@@ -1,0 +1,14 @@
+# Authority clip, English master (~90 s). Formal. Line-parallel with authority-hi.
+A | DawaSaathi is an independent, open-source project. It is not affiliated with PMBI or the Government of India.
+B | In 2022-23, out-of-pocket spending was 43.4% of India's total health expenditure. Medicines are a large part of it.
+C | PMBI's Jan Aushadhi Sugam app already offers generic search and a Kendra locator. DawaSaathi explores one step next to it.
+D | With DawaSaathi, the patient photographs the strip, or types the name, and confirms what was read.
+D | It then shows the exact Jan Aushadhi generic when one exists, its price per unit, and nearby Kendras, in nine languages.
+E | The AI model only reads the label. Matching is plain, auditable code.
+E | Salts, salt forms, strengths, release type and dosage form must all be identical.
+E | Otherwise it says: no safe match, ask your pharmacist. It never gives dosing advice.
+F | Photos are not stored, and users are told an AI service outside India reads them. No accounts, no tracking.
+G | The code is open, and every number is measured or cited: 1,646 automated tests, and 0 wrong matches in 237,667 synthetic checks.
+G | Accuracy on real photos is still pending, and will be published once tested.
+H | We ask for permission to reuse the official product and Kendra lists, with attribution, and for a small pilot with pharmacist review.
+H | If PMBI agrees, it can also show official stock data.

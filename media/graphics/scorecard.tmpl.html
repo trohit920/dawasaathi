@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style> body { width: 1200px; height: 1350px; overflow: hidden; } .slide { width: 1200px; height: 1350px; padding-top: 70px; gap: 22px; } .card { padding: 22px 28px; } .value { font-size: 64px; } </style></head>
+<body><section class="slide">
+  <div class="kicker"></div>
+  <h1>DawaSaathi scorecard</h1>
+  <p>Measured on structured inputs, not photos. Real-photo numbers stay pending until they are measured.</p>
+  <div class="grid">
+    <div class="card"><div class="value">{{fact:unit_tests_total}}</div><div class="label">automated tests</div></div>
+    <div class="card"><div class="value">{{fact:mutation_false_matches}}</div><div class="label">wrong matches in {{fact:mutation_checks}} synthetic checks</div></div>
+    <div class="card"><div class="value">{{fact:synthetic_precision}}</div><div class="label">safe-match precision, {{fact:synthetic_cases}} synthetic cases</div></div>
+    <div class="card"><div class="value">{{fact:catalogue_parse_coverage}}</div><div class="label">of catalogue medicines parsed; the rest are never matched</div></div>
+    <div class="card pending"><span class="chip">{{fact:real_photo_safe_match_precision}}</span><div class="label">Precision on real photos</div></div>
+    <div class="card pending"><span class="chip">{{fact:photo_abstention_rate}}</span><div class="label">Abstention on real photos</div></div>
+    <div class="card pending"><span class="chip">{{fact:cost_per_scan_usd}}</span><div class="label">Cost per scan</div></div>
+    <div class="card pending"><span class="chip">{{fact:model_comparison}}</span><div class="label">Three-model comparison</div></div>
+  </div>
+  <div class="source">Source: evals/results.json; catalogue snapshot fetched {{fact:catalogue_fetched}}.</div>
+  <div class="foot"><span>Independent project, not affiliated with PMBI or the Government of India.</span></div>
+</section></body></html>

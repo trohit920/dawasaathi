@@ -1,0 +1,294 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Dosage-form phrases (lower case) mapped to canonical forms. Longest phrase wins. filmCoated marks a distinct flag; equality with plain tablets needs a reviewed entry (none shipped). Builder additions 2026-10-05 (route-specific forms, each distinct from the plain form): dusting powder, powder for inhalation, ophthalmic ointment, vaginal tablets/gel, sublingual tablets. Fix-2: orally disintegrating strips/films are a distinct form from orally disintegrating tablets.",
+  "entries": [
+    {
+      "phrase": "tablets",
+      "form": "tablet"
+    },
+    {
+      "phrase": "tablet",
+      "form": "tablet"
+    },
+    {
+      "phrase": "tab",
+      "form": "tablet"
+    },
+    {
+      "phrase": "film coated tablets",
+      "form": "tablet",
+      "filmCoated": true
+    },
+    {
+      "phrase": "film-coated tablets",
+      "form": "tablet",
+      "filmCoated": true
+    },
+    {
+      "phrase": "film coated tablet",
+      "form": "tablet",
+      "filmCoated": true
+    },
+    {
+      "phrase": "dispersible tablets",
+      "form": "dispersible_tablet"
+    },
+    {
+      "phrase": "dispersible tablet",
+      "form": "dispersible_tablet"
+    },
+    {
+      "phrase": "chewable tablets",
+      "form": "chewable_tablet"
+    },
+    {
+      "phrase": "chewable tablet",
+      "form": "chewable_tablet"
+    },
+    {
+      "phrase": "orally disintegrating tablets",
+      "form": "orally_disintegrating"
+    },
+    {
+      "phrase": "orally disintegrating tablet",
+      "form": "orally_disintegrating"
+    },
+    {
+      "phrase": "oral disintegrating tablets",
+      "form": "orally_disintegrating"
+    },
+    {
+      "phrase": "mouth dissolving tablets",
+      "form": "orally_disintegrating"
+    },
+    {
+      "phrase": "orally disintegrating strips",
+      "form": "orally_disintegrating_film"
+    },
+    {
+      "phrase": "oral disintegrating strips",
+      "form": "orally_disintegrating_film"
+    },
+    {
+      "phrase": "effervescent tablets",
+      "form": "effervescent_tablet"
+    },
+    {
+      "phrase": "effervescent tablet",
+      "form": "effervescent_tablet"
+    },
+    {
+      "phrase": "capsules",
+      "form": "capsule"
+    },
+    {
+      "phrase": "capsule",
+      "form": "capsule"
+    },
+    {
+      "phrase": "hard gelatin capsules",
+      "form": "capsule"
+    },
+    {
+      "phrase": "soft gelatin capsules",
+      "form": "soft_gelatin_capsule"
+    },
+    {
+      "phrase": "soft gelatin capsule",
+      "form": "soft_gelatin_capsule"
+    },
+    {
+      "phrase": "softgel capsules",
+      "form": "soft_gelatin_capsule"
+    },
+    {
+      "phrase": "rotacaps",
+      "form": "dry_powder_capsule"
+    },
+    {
+      "phrase": "rotacap",
+      "form": "dry_powder_capsule"
+    },
+    {
+      "phrase": "syrup",
+      "form": "syrup"
+    },
+    {
+      "phrase": "dry syrup",
+      "form": "dry_syrup"
+    },
+    {
+      "phrase": "powder for oral suspension",
+      "form": "dry_syrup"
+    },
+    {
+      "phrase": "oral suspension",
+      "form": "oral_suspension"
+    },
+    {
+      "phrase": "oral solution",
+      "form": "oral_solution"
+    },
+    {
+      "phrase": "oral drops",
+      "form": "oral_drops"
+    },
+    {
+      "phrase": "eye drops",
+      "form": "eye_drops"
+    },
+    {
+      "phrase": "eye drop",
+      "form": "eye_drops"
+    },
+    {
+      "phrase": "ophthalmic solution",
+      "form": "eye_drops"
+    },
+    {
+      "phrase": "ear drops",
+      "form": "ear_drops"
+    },
+    {
+      "phrase": "eye ointment",
+      "form": "eye_ointment"
+    },
+    {
+      "phrase": "injection",
+      "form": "injection"
+    },
+    {
+      "phrase": "injections",
+      "form": "injection"
+    },
+    {
+      "phrase": "infusion",
+      "form": "infusion"
+    },
+    {
+      "phrase": "cream",
+      "form": "cream"
+    },
+    {
+      "phrase": "gel",
+      "form": "gel"
+    },
+    {
+      "phrase": "ointment",
+      "form": "ointment"
+    },
+    {
+      "phrase": "lotion",
+      "form": "lotion"
+    },
+    {
+      "phrase": "spray",
+      "form": "spray"
+    },
+    {
+      "phrase": "nasal spray",
+      "form": "nasal_spray"
+    },
+    {
+      "phrase": "inhaler",
+      "form": "inhaler_mdi"
+    },
+    {
+      "phrase": "metered dose inhaler",
+      "form": "inhaler_mdi"
+    },
+    {
+      "phrase": "respules",
+      "form": "respules"
+    },
+    {
+      "phrase": "transdermal patch",
+      "form": "transdermal_patch"
+    },
+    {
+      "phrase": "suppository",
+      "form": "suppository"
+    },
+    {
+      "phrase": "suppositories",
+      "form": "suppository"
+    },
+    {
+      "phrase": "shampoo",
+      "form": "shampoo"
+    },
+    {
+      "phrase": "facewash",
+      "form": "facewash"
+    },
+    {
+      "phrase": "face wash",
+      "form": "facewash"
+    },
+    {
+      "phrase": "foaming facewash",
+      "form": "facewash"
+    },
+    {
+      "phrase": "powder",
+      "form": "powder"
+    },
+    {
+      "phrase": "dusting powder",
+      "form": "dusting_powder"
+    },
+    {
+      "phrase": "powder for inhalation",
+      "form": "inhalation_powder"
+    },
+    {
+      "phrase": "inhalation powder",
+      "form": "inhalation_powder"
+    },
+    {
+      "phrase": "ophthalmic ointment",
+      "form": "eye_ointment"
+    },
+    {
+      "phrase": "vaginal tablets",
+      "form": "vaginal_tablet"
+    },
+    {
+      "phrase": "vaginal tablet",
+      "form": "vaginal_tablet"
+    },
+    {
+      "phrase": "vaginal gel",
+      "form": "vaginal_gel"
+    },
+    {
+      "phrase": "sublingual tablets",
+      "form": "sublingual_tablet"
+    },
+    {
+      "phrase": "sublingual tablet",
+      "form": "sublingual_tablet"
+    },
+    {
+      "phrase": "orally disintegrating strip",
+      "form": "orally_disintegrating_film"
+    },
+    {
+      "phrase": "oral disintegrating strip",
+      "form": "orally_disintegrating_film"
+    },
+    {
+      "phrase": "orally disintegrating film",
+      "form": "orally_disintegrating_film"
+    },
+    {
+      "phrase": "orally disintegrating films",
+      "form": "orally_disintegrating_film"
+    },
+    {
+      "phrase": "oral dispersible film",
+      "form": "orally_disintegrating_film"
+    }
+  ]
+}

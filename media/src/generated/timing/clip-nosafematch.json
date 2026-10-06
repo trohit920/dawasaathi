@@ -1,0 +1,60 @@
+{
+  "program": "clip-nosafematch",
+  "syllablesPerSecond": 4.34,
+  "language": "en",
+  "fps": 30,
+  "totalFrames": 410,
+  "totalSec": 13.667,
+  "lengthScale": 1.0,
+  "voice": "en_GB-alba-medium",
+  "scenes": [
+    {
+      "id": "C1",
+      "from": 0,
+      "durationInFrames": 100
+    },
+    {
+      "id": "C2",
+      "from": 100,
+      "durationInFrames": 176
+    },
+    {
+      "id": "C3",
+      "from": 276,
+      "durationInFrames": 134
+    }
+  ],
+  "lines": [
+    {
+      "scene": "C1",
+      "language": "en",
+      "text": "Same medicine, a different strength.",
+      "subtitles": {},
+      "from": 15,
+      "to": 82,
+      "startSec": 0.5,
+      "endSec": 2.741
+    },
+    {
+      "scene": "C2",
+      "language": "en",
+      "text": "DawaSaathi does not guess: no safe match, show this strip to your pharmacist.",
+      "subtitles": {},
+      "from": 115,
+      "to": 258,
+      "startSec": 3.841,
+      "endSec": 8.612
+    },
+    {
+      "scene": "C3",
+      "language": "en",
+      "text": "Confirm with your doctor or pharmacist before switching.",
+      "subtitles": {},
+      "from": 291,
+      "to": 392,
+      "startSec": 9.712,
+      "endSec": 13.079
+    }
+  ],
+  "cues": []
+}

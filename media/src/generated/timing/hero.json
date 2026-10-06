@@ -1,0 +1,219 @@
+{
+  "program": "hero",
+  "syllablesPerSecond": 5.26,
+  "language": "en",
+  "fps": 30,
+  "totalFrames": 2208,
+  "totalSec": 73.6,
+  "lengthScale": 0.82,
+  "voice": "en_GB-alba-medium",
+  "scenes": [
+    {
+      "id": "S1",
+      "from": 0,
+      "durationInFrames": 150
+    },
+    {
+      "id": "S2",
+      "from": 150,
+      "durationInFrames": 240
+    },
+    {
+      "id": "S3",
+      "from": 390,
+      "durationInFrames": 411
+    },
+    {
+      "id": "S4",
+      "from": 801,
+      "durationInFrames": 403
+    },
+    {
+      "id": "S5",
+      "from": 1204,
+      "durationInFrames": 270
+    },
+    {
+      "id": "S6",
+      "from": 1474,
+      "durationInFrames": 404
+    },
+    {
+      "id": "S7",
+      "from": 1878,
+      "durationInFrames": 330
+    }
+  ],
+  "lines": [
+    {
+      "scene": "S1",
+      "language": "en",
+      "text": "Every month, the same strips. The same bill.",
+      "subtitles": {
+        "hi": "हर महीने वही पट्टियाँ। वही बिल।"
+      },
+      "from": 15,
+      "to": 91,
+      "startSec": 0.5,
+      "endSec": 3.043
+    },
+    {
+      "scene": "S2",
+      "language": "en",
+      "text": "Families in India pay much of their healthcare from their own pockets, and medicines are a big part of it.",
+      "subtitles": {
+        "hi": "भारत में परिवार इलाज का बड़ा हिस्सा अब भी अपनी जेब से चुकाते हैं, और इसमें दवाइयों का बड़ा हिस्सा है।"
+      },
+      "from": 165,
+      "to": 314,
+      "startSec": 5.5,
+      "endSec": 10.469
+    },
+    {
+      "scene": "S3",
+      "language": "en",
+      "text": "There are 20,149 Jan Aushadhi Kendras. The government says their medicines cost 50% to 80% less.",
+      "subtitles": {
+        "hi": "देश में 20,149 जन औषधि केंद्र हैं। सरकार के अनुसार इनकी दवाइयाँ 50% से 80% तक सस्ती हैं।"
+      },
+      "from": 405,
+      "to": 631,
+      "startSec": 13.5,
+      "endSec": 21.035
+    },
+    {
+      "scene": "S3",
+      "language": "en",
+      "text": "PMBI's Jan Aushadhi Sugam app already lets you search generics and compare prices.",
+      "subtitles": {
+        "hi": "PMBI का जन औषधि सुगम ऐप पहले से जेनेरिक खोजने और दाम मिलाने की सुविधा देता है।"
+      },
+      "from": 642,
+      "to": 783,
+      "startSec": 21.385,
+      "endSec": 26.11
+    },
+    {
+      "scene": "S4",
+      "language": "en",
+      "text": "DawaSaathi is a prototype for one step next to it. Photograph the strip, or type the name, and confirm what it read.",
+      "subtitles": {
+        "hi": "दवासाथी उसके साथ एक कदम का प्रोटोटाइप है। पट्टी की फ़ोटो लीजिए या नाम लिखिए, और जो पढ़ा गया उसकी पुष्टि कीजिए।"
+      },
+      "from": 816,
+      "to": 1031,
+      "startSec": 27.21,
+      "endSec": 34.35
+    },
+    {
+      "scene": "S4",
+      "language": "en",
+      "text": "Then it shows the exact Jan Aushadhi generic, when one exists, and the saving per unit.",
+      "subtitles": {
+        "hi": "फिर, अगर मौजूद हो, तो यह ठीक वही जन औषधि जेनेरिक और प्रति इकाई बचत दिखाता है।"
+      },
+      "from": 1041,
+      "to": 1186,
+      "startSec": 34.7,
+      "endSec": 39.53
+    },
+    {
+      "scene": "S5",
+      "language": "en",
+      "text": "If anything differs, even the strength, it says: no safe match, ask your pharmacist.",
+      "subtitles": {
+        "hi": "ज़रा भी अंतर हो, चाहे मात्रा में ही, तो यह कहता है: सुरक्षित मिलान नहीं, अपने फ़ार्मासिस्ट से पूछें।"
+      },
+      "from": 1219,
+      "to": 1365,
+      "startSec": 40.63,
+      "endSec": 45.495
+    },
+    {
+      "scene": "S5",
+      "language": "en",
+      "text": "It never guesses.",
+      "subtitles": {
+        "hi": "यह कभी अनुमान नहीं लगाता।"
+      },
+      "from": 1375,
+      "to": 1407,
+      "startSec": 45.845,
+      "endSec": 46.901
+    },
+    {
+      "scene": "S6",
+      "language": "en",
+      "text": "1,646 automated tests. 0 wrong matches on 237,667 synthetic checks.",
+      "subtitles": {
+        "hi": "1,646 स्वचालित टेस्ट। 237,667 कृत्रिम जाँचों में 0 ग़लत मिलान।"
+      },
+      "from": 1489,
+      "to": 1733,
+      "startSec": 49.63,
+      "endSec": 57.757
+    },
+    {
+      "scene": "S6",
+      "language": "en",
+      "text": "Accuracy on real photos is still pending, and the app says so.",
+      "subtitles": {
+        "hi": "असली फ़ोटो पर सटीकता की जाँच अभी बाकी है, और ऐप यही बताता है।"
+      },
+      "from": 1743,
+      "to": 1860,
+      "startSec": 58.107,
+      "endSec": 62.008
+    },
+    {
+      "scene": "S7",
+      "language": "en",
+      "text": "Make a slip for the pharmacist, or hear it read aloud.",
+      "subtitles": {
+        "hi": "फ़ार्मासिस्ट के लिए पर्ची बनाइए, या उसे पढ़कर सुनिए।"
+      },
+      "from": 1893,
+      "to": 1975,
+      "startSec": 63.108,
+      "endSec": 65.836
+    },
+    {
+      "scene": "S7",
+      "language": "hi",
+      "text": "मुझे यह जन औषधि जेनेरिक दवा चाहिए।",
+      "subtitles": {
+        "hi": "मुझे यह जन औषधि जेनेरिक दवा चाहिए।"
+      },
+      "from": 1986,
+      "to": 2063,
+      "startSec": 66.186,
+      "endSec": 68.775
+    },
+    {
+      "scene": "S7",
+      "language": "en",
+      "text": "Open source and free. It goes live once the data permission is granted.",
+      "subtitles": {
+        "hi": "कोड खुला है और मुफ़्त है। डेटा की अनुमति मिलने पर यह शुरू होगा।"
+      },
+      "from": 2074,
+      "to": 2190,
+      "startSec": 69.125,
+      "endSec": 73.015
+    }
+  ],
+  "cues": [
+    {
+      "sound": "shutter",
+      "frame": 894
+    },
+    {
+      "sound": "ticks",
+      "frame": 1041
+    },
+    {
+      "sound": "chime",
+      "frame": 1086
+    }
+  ]
+}

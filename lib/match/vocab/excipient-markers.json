@@ -1,0 +1,13 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Phrases marking an ingredient as an excipient, not an active. A parenthesis that is exactly a marker drops the preceding ingredient; a parenthesis ending in a marker is dropped whole. \"as elemental X\" is NOT an excipient marker (it sets the elemental strength basis).",
+  "entries": [
+    "as buffer",
+    "as preservative",
+    "as stabiliser",
+    "as stabilizer",
+    "as antioxidant",
+    "as preservatives"
+  ]
+}

@@ -1,0 +1,4 @@
+# Clip: the MCP server (English).
+C1 | The same exact matcher runs as an open MCP server.
+C2 | Any AI agent can look up the Jan Aushadhi generic, never a closest match.
+C3 | Every answer carries the safety line.

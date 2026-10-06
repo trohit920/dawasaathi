@@ -1,0 +1,124 @@
+{
+  "program": "tour",
+  "syllablesPerSecond": 4.91,
+  "language": "en",
+  "fps": 30,
+  "totalFrames": 1312,
+  "totalSec": 43.733,
+  "lengthScale": 0.94,
+  "voice": "en_GB-alba-medium",
+  "scenes": [
+    {
+      "id": "K1",
+      "from": 0,
+      "durationInFrames": 175
+    },
+    {
+      "id": "K2",
+      "from": 175,
+      "durationInFrames": 150
+    },
+    {
+      "id": "K3",
+      "from": 325,
+      "durationInFrames": 455
+    },
+    {
+      "id": "K4",
+      "from": 780,
+      "durationInFrames": 343
+    },
+    {
+      "id": "K5",
+      "from": 1123,
+      "durationInFrames": 189
+    }
+  ],
+  "lines": [
+    {
+      "scene": "K1",
+      "language": "en",
+      "text": "No photo? Type the medicine instead. The same confirm step comes first.",
+      "subtitles": {
+        "hi": "फ़ोटो नहीं है? दवा का नाम लिखिए। पहले वही पुष्टि का कदम आता है।"
+      },
+      "from": 15,
+      "to": 157,
+      "startSec": 0.5,
+      "endSec": 5.225
+    },
+    {
+      "scene": "K2",
+      "language": "en",
+      "text": "Add each medicine to My list, and get one slip for the whole prescription.",
+      "subtitles": {
+        "hi": "हर दवा को 'मेरी सूची' में जोड़िए, और पूरे पर्चे के लिए एक पर्ची पाइए।"
+      },
+      "from": 190,
+      "to": 305,
+      "startSec": 6.325,
+      "endSec": 10.168
+    },
+    {
+      "scene": "K3",
+      "language": "en",
+      "text": "Enter a PIN code. 175037 shows Cholthra, Sarkaghat, Mandi, and each Kendra's straight-line distance.",
+      "subtitles": {
+        "hi": "पिन कोड डालिए। 175037 पर चोलथरा, सरकाघाट, मंडी दिखता है, और हर केंद्र की सीधी दूरी।"
+      },
+      "from": 340,
+      "to": 571,
+      "startSec": 11.325,
+      "endSec": 19.046
+    },
+    {
+      "scene": "K3",
+      "language": "en",
+      "text": "81% of India's PIN codes are located precisely. For the rest, the app says so.",
+      "subtitles": {
+        "hi": "भारत के 81% पिन कोड की सटीक जगह पता है। बाकी के लिए ऐप यह साफ़ बताता है।"
+      },
+      "from": 582,
+      "to": 762,
+      "startSec": 19.396,
+      "endSec": 25.398
+    },
+    {
+      "scene": "K4",
+      "language": "en",
+      "text": "People can tell others whether a Kendra had the medicine. These are user reports, and they are not verified.",
+      "subtitles": {
+        "hi": "लोग दूसरों को बता सकते हैं कि केंद्र पर दवा मिली या नहीं। यह उपयोगकर्ताओं की जानकारी है, जाँची नहीं गई।"
+      },
+      "from": 795,
+      "to": 976,
+      "startSec": 26.498,
+      "endSec": 32.535
+    },
+    {
+      "scene": "K4",
+      "language": "en",
+      "text": "An official stock feed is ready, if PMBI agrees to share it.",
+      "subtitles": {
+        "hi": "PMBI सहमत हो, तो आधिकारिक स्टॉक जानकारी के लिए ऐप तैयार है।"
+      },
+      "from": 987,
+      "to": 1105,
+      "startSec": 32.886,
+      "endSec": 36.821
+    },
+    {
+      "scene": "K5",
+      "language": "en",
+      "text": "And if a result looks wrong, report it in a few taps. No personal details are asked.",
+      "subtitles": {
+        "hi": "और अगर कोई नतीजा ग़लत लगे, तो कुछ टैप में बताइए। कोई निजी जानकारी नहीं माँगी जाती।"
+      },
+      "from": 1138,
+      "to": 1294,
+      "startSec": 37.921,
+      "endSec": 43.146
+    }
+  ],
+  "cues": []
+}

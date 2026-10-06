@@ -1,0 +1,80 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Same-molecule spelling or INN variants, applied as lower-case whole-phrase replacement. kind \"wrapper\" marks a combination name whose parenthesised components are parsed instead (F8).",
+  "entries": [
+    {
+      "from": "amoxycillin",
+      "to": "amoxicillin"
+    },
+    {
+      "from": "frusemide",
+      "to": "furosemide"
+    },
+    {
+      "from": "lignocaine",
+      "to": "lidocaine"
+    },
+    {
+      "from": "sulphamethoxazole",
+      "to": "sulfamethoxazole"
+    },
+    {
+      "from": "sulphate",
+      "to": "sulfate"
+    },
+    {
+      "from": "besylate",
+      "to": "besilate"
+    },
+    {
+      "from": "mesylate",
+      "to": "mesilate"
+    },
+    {
+      "from": "torsemide",
+      "to": "torasemide"
+    },
+    {
+      "from": "glyceryl trinitrate",
+      "to": "nitroglycerin"
+    },
+    {
+      "from": "cholecalciferol",
+      "to": "vitamin d3"
+    },
+    {
+      "from": "paracetamol",
+      "to": "acetaminophen"
+    },
+    {
+      "from": "thyroxine sodium",
+      "to": "levothyroxine sodium"
+    },
+    {
+      "from": "clavulanate",
+      "to": "clavulanic acid"
+    },
+    {
+      "from": "valproate",
+      "to": "valproic acid"
+    },
+    {
+      "from": "aspirin",
+      "to": "acetylsalicylic acid"
+    },
+    {
+      "from": "dicycloverine",
+      "to": "dicyclomine"
+    },
+    {
+      "from": "hcl",
+      "to": "hydrochloride"
+    },
+    {
+      "from": "co-trimoxazole",
+      "to": "co-trimoxazole",
+      "kind": "wrapper"
+    }
+  ]
+}

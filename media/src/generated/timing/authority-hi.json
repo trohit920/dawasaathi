@@ -1,0 +1,185 @@
+{
+  "program": "authority-hi",
+  "syllablesPerSecond": 5.27,
+  "language": "hi",
+  "fps": 30,
+  "totalFrames": 3084,
+  "totalSec": 102.8,
+  "lengthScale": 0.88,
+  "voice": "hi_IN-pratham-medium",
+  "scenes": [
+    {
+      "id": "A",
+      "from": 0,
+      "durationInFrames": 250
+    },
+    {
+      "id": "B",
+      "from": 250,
+      "durationInFrames": 292
+    },
+    {
+      "id": "C",
+      "from": 542,
+      "durationInFrames": 329
+    },
+    {
+      "id": "D",
+      "from": 871,
+      "durationInFrames": 483
+    },
+    {
+      "id": "E",
+      "from": 1354,
+      "durationInFrames": 546
+    },
+    {
+      "id": "F",
+      "from": 1900,
+      "durationInFrames": 258
+    },
+    {
+      "id": "G",
+      "from": 2158,
+      "durationInFrames": 500
+    },
+    {
+      "id": "H",
+      "from": 2658,
+      "durationInFrames": 426
+    }
+  ],
+  "lines": [
+    {
+      "scene": "A",
+      "language": "hi",
+      "text": "दवासाथी एक स्वतंत्र, ओपन-सोर्स परियोजना है। इसका PMBI या भारत सरकार से कोई संबंध नहीं।",
+      "subtitles": {},
+      "from": 15,
+      "to": 232,
+      "startSec": 0.5,
+      "endSec": 7.745
+    },
+    {
+      "scene": "B",
+      "language": "hi",
+      "text": "वर्ष 2022-23 में, कुल स्वास्थ्य व्यय का 43.4% लोगों ने अपनी जेब से दिया। इसमें दवाइयों का बड़ा हिस्सा है।",
+      "subtitles": {},
+      "from": 265,
+      "to": 524,
+      "startSec": 8.845,
+      "endSec": 17.482
+    },
+    {
+      "scene": "C",
+      "language": "hi",
+      "text": "PMBI का जन औषधि सुगम ऐप पहले से जेनेरिक खोज, दाम की तुलना और केंद्र खोजने की सुविधा देता है। दवासाथी उसके साथ एक कदम आज़माता है।",
+      "subtitles": {},
+      "from": 557,
+      "to": 853,
+      "startSec": 18.582,
+      "endSec": 28.439
+    },
+    {
+      "scene": "D",
+      "language": "hi",
+      "text": "दवासाथी में मरीज़ पट्टी की फ़ोटो लेकर या नाम लिखकर, पढ़ी गई जानकारी की पुष्टि करता है।",
+      "subtitles": {},
+      "from": 886,
+      "to": 1057,
+      "startSec": 29.539,
+      "endSec": 35.228
+    },
+    {
+      "scene": "D",
+      "language": "hi",
+      "text": "फिर ऐप, अगर मौजूद हो, ठीक वही जन औषधि जेनेरिक, प्रति इकाई दाम और सीधी दूरी के साथ पास के केंद्र दिखाता है, नौ भाषाओं में।",
+      "subtitles": {},
+      "from": 1067,
+      "to": 1336,
+      "startSec": 35.578,
+      "endSec": 44.53
+    },
+    {
+      "scene": "E",
+      "language": "hi",
+      "text": "AI केवल लेबल पढ़ता है। मिलान साधारण, जाँचने योग्य कोड करता है।",
+      "subtitles": {},
+      "from": 1369,
+      "to": 1523,
+      "startSec": 45.63,
+      "endSec": 50.761
+    },
+    {
+      "scene": "E",
+      "language": "hi",
+      "text": "साल्ट, उसका रूप, मात्रा, रिलीज़ और दवा का रूप, सब एक जैसे होने चाहिए।",
+      "subtitles": {},
+      "from": 1533,
+      "to": 1694,
+      "startSec": 51.111,
+      "endSec": 56.463
+    },
+    {
+      "scene": "E",
+      "language": "hi",
+      "text": "वरना ऐप कहता है: सुरक्षित मिलान नहीं, फ़ार्मासिस्ट से पूछें। खुराक की सलाह कभी नहीं।",
+      "subtitles": {},
+      "from": 1704,
+      "to": 1882,
+      "startSec": 56.813,
+      "endSec": 62.723
+    },
+    {
+      "scene": "F",
+      "language": "hi",
+      "text": "फ़ोटो सहेजी नहीं जातीं, और उपयोगकर्ता जानते हैं कि उन्हें भारत के बाहर एक AI सेवा पढ़ती है। न खाता, न ट्रैकिंग।",
+      "subtitles": {},
+      "from": 1915,
+      "to": 2140,
+      "startSec": 63.823,
+      "endSec": 71.323
+    },
+    {
+      "scene": "G",
+      "language": "hi",
+      "text": "कोड खुला है, और हर आँकड़ा मापा हुआ या स्रोत सहित है: 1,646 स्वचालित टेस्ट, और 237,667 कृत्रिम जाँचों में 0 ग़लत मिलान।",
+      "subtitles": {},
+      "from": 2173,
+      "to": 2492,
+      "startSec": 72.423,
+      "endSec": 83.081
+    },
+    {
+      "scene": "G",
+      "language": "hi",
+      "text": "असली फ़ोटो पर सटीकता की जाँच बाकी है, और जाँच के बाद प्रकाशित होगी।",
+      "subtitles": {},
+      "from": 2503,
+      "to": 2640,
+      "startSec": 83.431,
+      "endSec": 87.994
+    },
+    {
+      "scene": "H",
+      "language": "hi",
+      "text": "हमारा अनुरोध: आधिकारिक दवा और केंद्र सूची के स्रोत सहित उपयोग की अनुमति, और फ़ार्मासिस्ट समीक्षा के साथ एक छोटा पायलट।",
+      "subtitles": {},
+      "from": 2673,
+      "to": 2914,
+      "startSec": 89.094,
+      "endSec": 97.139
+    },
+    {
+      "scene": "H",
+      "language": "hi",
+      "text": "PMBI सहमत हो, तो ऐप आधिकारिक स्टॉक जानकारी भी दिखा सकता है।",
+      "subtitles": {},
+      "from": 2925,
+      "to": 3066,
+      "startSec": 97.489,
+      "endSec": 102.215
+    }
+  ],
+  "cues": []
+}

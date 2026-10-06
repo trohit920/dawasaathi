@@ -1,0 +1,23 @@
+{
+  "name": "dawasaathi-media",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Media workspace (film, clips, graphics). Remotion is isolated here; the app does not depend on it.",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "remotion": "4.0.532",
+    "@remotion/cli": "4.0.532",
+    "@remotion/renderer": "4.0.532",
+    "@remotion/bundler": "4.0.532",
+    "@remotion/fonts": "4.0.532",
+    "roughjs": "4.6.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "scripts": {
+    "media": "cd .. && tsx media/scripts/media-all.ts",
+    "grids": "cd .. && tsx media/scripts/render.ts --grids",
+    "render": "cd .. && tsx media/scripts/render.ts --final"
+  }
+}

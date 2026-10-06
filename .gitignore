@@ -1,0 +1,43 @@
+node_modules/
+.next/
+.next-*/
+.env
+.env.*
+__pycache__/
+.venv/
+data/snapshots/
+data/raw/
+evals/real/
+media/out/
+public/data/
+public/demo/
+data/build/
+.dev/screens/
+media/models/
+*.onnx
+*.egg-info/
+coverage/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.tsbuildinfo
+next-env.d.ts
+!.env.example
+public/sw.js
+public/sw.js.map
+public/sw-*.js
+public/sw-*.js.map
+public/swe-worker-*.js
+mcp/dist/
+# Media inputs derived from the official lists (need PMBI permission to publish)
+media/public/app/
+media/src/generated/kendra-dots.json
+media/src/generated/mcp-transcript.json
+media/graphics/carousel.html
+
+# Playwright run output
+test-results/
+playwright-report/
+
+# local development data (reports received by the dev server)
+.local/

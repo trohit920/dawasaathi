@@ -1,0 +1,12 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Explicit rules that make a strip 'eq. to <base> X' (basis base_eq) equal to a catalogue strength stated without basis (as_labelled). Each entry asserts that for this molecule and salt form the catalogue/IP label strength is expressed as the base. No other base_eq vs as_labelled pair is ever equal. Elemental never equals as_labelled.",
+  "entries": [
+    {
+      "molecule": "amlodipine",
+      "saltForm": "besilate",
+      "rule": "label strength is amlodipine base (plan trap T12)"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "program": "authority-en",
+  "syllablesPerSecond": 5.19,
+  "language": "en",
+  "fps": 30,
+  "totalFrames": 2785,
+  "totalSec": 92.833,
+  "lengthScale": 0.82,
+  "voice": "en_GB-alba-medium",
+  "scenes": [
+    {
+      "id": "A",
+      "from": 0,
+      "durationInFrames": 226
+    },
+    {
+      "id": "B",
+      "from": 226,
+      "durationInFrames": 292
+    },
+    {
+      "id": "C",
+      "from": 518,
+      "durationInFrames": 253
+    },
+    {
+      "id": "D",
+      "from": 771,
+      "durationInFrames": 410
+    },
+    {
+      "id": "E",
+      "from": 1181,
+      "durationInFrames": 474
+    },
+    {
+      "id": "F",
+      "from": 1655,
+      "durationInFrames": 240
+    },
+    {
+      "id": "G",
+      "from": 1895,
+      "durationInFrames": 542
+    },
+    {
+      "id": "H",
+      "from": 2437,
+      "durationInFrames": 348
+    }
+  ],
+  "lines": [
+    {
+      "scene": "A",
+      "language": "en",
+      "text": "DawaSaathi is an independent, open-source project. It is not affiliated with PMBI or the Government of India.",
+      "subtitles": {},
+      "from": 15,
+      "to": 208,
+      "startSec": 0.5,
+      "endSec": 6.932
+    },
+    {
+      "scene": "B",
+      "language": "en",
+      "text": "In 2022-23, out-of-pocket spending was 43.4% of India's total health expenditure. Medicines are a large part of it.",
+      "subtitles": {},
+      "from": 241,
+      "to": 500,
+      "startSec": 8.032,
+      "endSec": 16.67
+    },
+    {
+      "scene": "C",
+      "language": "en",
+      "text": "PMBI's Jan Aushadhi Sugam app already offers generic search and a Kendra locator. DawaSaathi explores one step next to it.",
+      "subtitles": {},
+      "from": 533,
+      "to": 753,
+      "startSec": 17.77,
+      "endSec": 25.084
+    },
+    {
+      "scene": "D",
+      "language": "en",
+      "text": "With DawaSaathi, the patient photographs the strip, or types the name, and confirms what was read.",
+      "subtitles": {},
+      "from": 786,
+      "to": 944,
+      "startSec": 26.184,
+      "endSec": 31.467
+    },
+    {
+      "scene": "D",
+      "language": "en",
+      "text": "It then shows the exact Jan Aushadhi generic when one exists, its price per unit, and nearby Kendras, in nine languages.",
+      "subtitles": {},
+      "from": 954,
+      "to": 1163,
+      "startSec": 31.817,
+      "endSec": 38.783
+    },
+    {
+      "scene": "E",
+      "language": "en",
+      "text": "The AI model only reads the label. Matching is plain, auditable code.",
+      "subtitles": {},
+      "from": 1196,
+      "to": 1317,
+      "startSec": 39.883,
+      "endSec": 43.911
+    },
+    {
+      "scene": "E",
+      "language": "en",
+      "text": "Salts, salt forms, strengths, release type and dosage form must all be identical.",
+      "subtitles": {},
+      "from": 1328,
+      "to": 1481,
+      "startSec": 44.261,
+      "endSec": 49.37
+    },
+    {
+      "scene": "E",
+      "language": "en",
+      "text": "Otherwise it says: no safe match, ask your pharmacist. It never gives dosing advice.",
+      "subtitles": {},
+      "from": 1492,
+      "to": 1637,
+      "startSec": 49.72,
+      "endSec": 54.561
+    },
+    {
+      "scene": "F",
+      "language": "en",
+      "text": "Photos are not stored, and users are told an AI service outside India reads them. No accounts, no tracking.",
+      "subtitles": {},
+      "from": 1670,
+      "to": 1860,
+      "startSec": 55.661,
+      "endSec": 62.012
+    },
+    {
+      "scene": "G",
+      "language": "en",
+      "text": "The code is open, and every number is measured or cited: 1,646 automated tests, and 0 wrong matches in 237,667 synthetic checks.",
+      "subtitles": {},
+      "from": 1910,
+      "to": 2278,
+      "startSec": 63.661,
+      "endSec": 75.921
+    },
+    {
+      "scene": "G",
+      "language": "en",
+      "text": "Accuracy on real photos is still pending, and will be published once tested.",
+      "subtitles": {},
+      "from": 2288,
+      "to": 2419,
+      "startSec": 76.271,
+      "endSec": 80.625
+    },
+    {
+      "scene": "H",
+      "language": "en",
+      "text": "We ask for permission to reuse the official product and Kendra lists, with attribution, and for a small pilot with pharmacist review.",
+      "subtitles": {},
+      "from": 2452,
+      "to": 2653,
+      "startSec": 81.725,
+      "endSec": 88.436
+    },
+    {
+      "scene": "H",
+      "language": "en",
+      "text": "If PMBI agrees, it can also show official stock data.",
+      "subtitles": {},
+      "from": 2664,
+      "to": 2767,
+      "startSec": 88.786,
+      "endSec": 92.245
+    }
+  ],
+  "cues": []
+}

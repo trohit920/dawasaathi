@@ -1,0 +1,29 @@
+{
+  "name": "janaushadhi-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server for exact Jan Aushadhi generic lookup. Ships no data; reads JANAUSHADHI_DATA_DIR.",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.0"
+  },
+  "bin": {
+    "janaushadhi-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist/server.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsx build.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

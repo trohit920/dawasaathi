@@ -1,0 +1,68 @@
+{
+  "note": "Cited public statistics. Each value was checked against the linked page on 2026-10-05 and is shown on screen with its source line.",
+  "entries": {
+    "cited_oop_2022_23": {
+      "value": "43.4%",
+      "label": "Out-of-pocket spending, share of India's total health expenditure, 2022-23",
+      "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+      "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+      "asOf": "2022-23",
+      "asOfHi": "2022-23",
+      "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से"
+    },
+    "cited_oop_2013_14": {
+      "value": "64.2%",
+      "label": "Out-of-pocket spending, share of India's total health expenditure, 2013-14",
+      "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+      "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+      "asOf": "2013-14",
+      "asOfHi": "2013-14",
+      "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से"
+    },
+    "cited_kendras_2026_06_30": {
+      "value": "20,149",
+      "label": "Jan Aushadhi Kendras operating",
+      "source": "Indian Pharma Post, 24 July 2026",
+      "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+      "asOf": "30 June 2026",
+      "asOfHi": "30 जून 2026",
+      "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026"
+    },
+    "cited_price_gap": {
+      "value": "50% to 80%",
+      "label": "Jan Aushadhi prices lower than branded alternatives, according to the government",
+      "source": "Indian Pharma Post, 24 July 2026",
+      "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+      "asOf": "24 July 2026",
+      "asOfHi": "24 जुलाई 2026",
+      "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026"
+    },
+    "cited_medicines_oop": {
+      "value": "a large part",
+      "label": "Medicines' share of out-of-pocket spending (qualitative; no single figure quoted)",
+      "source": "Prinja et al. 2022, Health Policy and Planning 37(9)",
+      "url": "https://pure.jgu.edu.in/id/eprint/4726/",
+      "asOf": "2022",
+      "asOfHi": "2022",
+      "sourceHi": "प्रिंजा व अन्य 2022, Health Policy and Planning 37(9)"
+    },
+    "cited_price_gap_low": {
+      "value": "50%",
+      "label": "Lower end of the Jan Aushadhi price gap versus branded, according to the government",
+      "source": "Indian Pharma Post, 24 July 2026",
+      "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+      "asOf": "24 July 2026",
+      "asOfHi": "24 जुलाई 2026",
+      "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026"
+    },
+    "cited_price_gap_high": {
+      "value": "80%",
+      "label": "Upper end of the Jan Aushadhi price gap versus branded, according to the government",
+      "source": "Indian Pharma Post, 24 July 2026",
+      "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+      "asOf": "24 July 2026",
+      "asOfHi": "24 जुलाई 2026",
+      "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026"
+    }
+  }
+}

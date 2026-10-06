@@ -1,0 +1,12 @@
+#!/bin/sh
+# Refuse commits that stage local-only, generated, data-derived, photo or secret files.
+# Enable with: git config core.hooksPath .githooks
+pattern='(^|/)CLAUDE\.md$|^\.dev/|^data/snapshots/|^data/raw/|^data/build/|(^|/)\.env($|\.)|^public/data/|^public/demo/|^evals/real/|^media/out/|^media/models/|^media/public/app/|^media/src/generated/(kendra-dots|mcp-transcript)\.json$|^media/graphics/carousel\.html$|^test-results/|\.(jpe?g|heic|heif|png|webp|onnx)$'
+allowed='(^|/)\.env\.example$|^public/icons/|^app/.*\.png$|^media/public/fonts/'
+blocked=$(git diff --cached --name-only --diff-filter=ACMR | grep -vE "$allowed" | grep -E "$pattern" || true)
+if [ -n "$blocked" ]; then
+  echo "pre-commit: refusing to commit local-only, data-derived or photo files:" >&2
+  echo "$blocked" >&2
+  exit 1
+fi
+exit 0

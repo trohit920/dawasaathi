@@ -1,0 +1,15 @@
+<section class="slide">
+  <h2>Scorecard</h2>
+  <div class="grid">
+    <div class="card"><div class="value">{{fact:unit_tests_total}}</div><div class="label">automated tests</div></div>
+    <div class="card"><div class="value">{{fact:mutation_false_matches}}</div><div class="label">wrong matches in {{fact:mutation_checks}} synthetic checks</div></div>
+    <div class="card"><div class="value">{{fact:synthetic_precision}}</div><div class="label">safe-match precision on {{fact:synthetic_cases}} synthetic cases (lower bound {{fact:synthetic_precision_ci_low}})</div></div>
+    <div class="card"><div class="value">{{fact:matcher_latency_p95_ms}}</div><div class="label">matcher p95 latency, local code</div></div>
+    <div class="card pending"><span class="chip">{{fact:real_photo_safe_match_precision}}</span><div class="label">Precision on real photos</div></div>
+    <div class="card pending"><span class="chip">{{fact:photo_abstention_rate}}</span><div class="label">Abstention on real photos</div></div>
+    <div class="card pending"><span class="chip">{{fact:cost_per_scan_usd}}</span><div class="label">Cost per scan</div></div>
+    <div class="card pending"><span class="chip">{{fact:model_comparison}}</span><div class="label">Three-model comparison</div></div>
+  </div>
+  <div class="source">Source: evals/results.json. Measured numbers are on structured inputs, not photos.</div>
+  <div class="foot"><span>Independent project, not affiliated with PMBI or the Government of India.</span></div>
+</section>

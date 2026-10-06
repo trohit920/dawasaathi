@@ -1,0 +1,14 @@
+# Locked versions for a clean CI environment (pip-compile style, hashes not required).
+# Local dev reuses the conda base site-packages via --system-site-packages.
+httpx==0.28.1
+pandas==2.2.3
+numpy==2.2.1
+ruff==0.16.10
+mypy==2.4.0
+pytest==9.1.1
+hypothesis==6.168.3
+# Media tooling (media/pymedia): TTS and PDF checks. faster-whisper is optional
+# (captions step only) and is typed through a mypy override.
+piper-tts==1.8.0
+onnxruntime==1.28.0
+pypdf==6.15.0

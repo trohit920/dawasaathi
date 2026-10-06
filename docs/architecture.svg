@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-labelledby="t d" font-family="Noto Sans, Arial, sans-serif" font-size="14">
+  <title id="t">DawaSaathi architecture</title>
+  <desc id="d">Phone browser sends a compressed photo to the scan API, which asks the extraction model for text only. The user confirms; a deterministic matcher in the browser compares against the Jan Aushadhi catalogue and finds Kendras.</desc>
+  <rect width="880" height="420" fill="#ffffff"/>
+  <g stroke="#1f2a2e" stroke-width="2" fill="#ffffff">
+    <rect x="20" y="40" width="250" height="340" rx="14"/>
+    <rect x="320" y="40" width="250" height="160" rx="14"/>
+    <rect x="320" y="230" width="250" height="150" rx="14"/>
+    <rect x="620" y="40" width="240" height="160" rx="14"/>
+    <rect x="620" y="230" width="240" height="150" rx="14"/>
+  </g>
+  <g fill="#1f2a2e">
+    <text x="36" y="68" font-weight="700">Phone browser (PWA)</text>
+    <text x="36" y="96">1. Photo, EXIF stripped, compressed</text>
+    <text x="36" y="122">3. User confirms every field</text>
+    <text x="36" y="148">4. Matcher (Web Worker):</text>
+    <text x="52" y="170">exact equality or NO_SAFE_MATCH</text>
+    <text x="36" y="196">5. Per-unit price, savings</text>
+    <text x="36" y="222">6. Nearest Kendras (location</text>
+    <text x="52" y="244">never leaves the device)</text>
+    <text x="36" y="270">7. Slip: print, share, read aloud</text>
+    <text x="36" y="310" fill="#0f6e6e">Demo strips: zero API calls</text>
+    <text x="336" y="68" font-weight="700">/api/scan (Node, bom1)</text>
+    <text x="336" y="96">Rate limit before body read</text>
+    <text x="336" y="122">Streamed size cap, type check</text>
+    <text x="336" y="148">Daily budget reserve</text>
+    <text x="336" y="174">Image never stored or logged</text>
+    <text x="336" y="258" font-weight="700">Static data (built locally)</text>
+    <text x="336" y="286">catalogue.json, Kendra index</text>
+    <text x="336" y="312">Snapshot provenance: URL and</text>
+    <text x="336" y="334">fetch time (UTC stored, IST shown)</text>
+    <text x="636" y="68" font-weight="700">Extraction model</text>
+    <text x="636" y="96">Reads label text into a</text>
+    <text x="636" y="118">strict schema. Never matches,</text>
+    <text x="636" y="140">prices or advises.</text>
+    <text x="636" y="258" font-weight="700">Optional services</text>
+    <text x="636" y="286">Upstash: rate limit, budget</text>
+    <text x="636" y="312">Langfuse: redacted traces</text>
+    <text x="636" y="338">Unset: memory / no-op</text>
+  </g>
+  <g stroke="#0f6e6e" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M270 100 H316"/>
+    <path d="M570 110 H616"/>
+    <path d="M320 300 H274"/>
+    <path d="M570 300 H616"/>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f6e6e"/></marker></defs>
+  <text x="440" y="408" text-anchor="middle" fill="#4a5a5f">2. Extracted text returns to the phone; nothing is matched on the server.</text>
+</svg>

@@ -1,0 +1,7 @@
+<section class="slide">
+  <h2>What broke, and what changed</h2>
+  <div class="card"><div class="label">A separate AI test agent found that a strip ingredient whose name contained " + " matched combination products without the other ingredients being checked.</div><p>Fix: every component is checked, the component count must agree, and regression tests cover it.</p></div>
+  <div class="card"><div class="label">My first self-match metric could never fail: it compared the matcher with itself.</div><p>Fix: an independent canonical comparison, and a mutation eval over every attribute.</p></div>
+  <div class="card"><div class="label">Medicines whose list rows cannot be parsed were reported as "not in the list".</div><p>Fix: a separate "cannot verify" answer that sends you to a Kendra or pharmacist.</p></div>
+  <div class="foot"><span>Independent project, not affiliated with PMBI or the Government of India.</span></div>
+</section>

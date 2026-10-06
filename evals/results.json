@@ -1,0 +1,357 @@
+{
+  "generated_by": "npm run evals (scripts/matcher-eval.ts + python -m dawasaathi_evals)",
+  "metrics": {
+    "catalogue_parse_coverage": {
+      "value": 0.7844705882352941,
+      "status": "measured",
+      "n": 2125,
+      "ci95": null,
+      "method": "parsed medicine rows / all medicine rows (surgical excluded); unparseable abstain",
+      "dataset": "catalogue snapshot 20261004T151713Z",
+      "measured_at_utc": "2026-10-04T20:36:01Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "cost_per_scan_usd": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "mean API cost per scan from recorded token usage (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    },
+    "extraction_field_accuracy": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "per-field exact accuracy of model readings against hand labels on the sealed test split (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    },
+    "matcher_false_matches_negative": {
+      "ci95": null,
+      "dataset": "catalogue snapshot 20261004T151713Z, structured inputs (not photos)",
+      "measured_at_utc": "2026-10-04T20:35:55Z",
+      "machine": "local development machine (linux x64, Node v22.23.2)",
+      "status": "measured",
+      "value": 0,
+      "n": 237667,
+      "by_mutation": {
+        "strength_x2": {
+          "n": 2383,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 1917,
+            "MATCH": 372,
+            "CANNOT_VERIFY": 94
+          }
+        },
+        "strength_half": {
+          "n": 2383,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 1916,
+            "MATCH": 373,
+            "CANNOT_VERIFY": 94
+          }
+        },
+        "salt_form": {
+          "n": 157285,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 150217,
+            "CANNOT_VERIFY": 7064,
+            "MATCH": 4
+          }
+        },
+        "release": {
+          "n": 14298,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 13634,
+            "MATCH": 22,
+            "CANNOT_VERIFY": 642
+          }
+        },
+        "dosage_form": {
+          "n": 47250,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 45556,
+            "MATCH": 51,
+            "CANNOT_VERIFY": 1643
+          }
+        },
+        "film_coat": {
+          "n": 1128,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 1104,
+            "CANNOT_VERIFY": 24
+          }
+        },
+        "drop_component": {
+          "n": 1288,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 781,
+            "MATCH": 454,
+            "CANNOT_VERIFY": 53
+          }
+        },
+        "add_component": {
+          "n": 1500,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 1500
+          }
+        },
+        "swap_strengths": {
+          "n": 681,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 656,
+            "CANNOT_VERIFY": 25
+          }
+        },
+        "basis": {
+          "n": 2383,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 2276,
+            "CANNOT_VERIFY": 107
+          }
+        },
+        "dimension": {
+          "n": 2383,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 2276,
+            "CANNOT_VERIFY": 107
+          }
+        },
+        "strength_slot": {
+          "n": 2253,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NO_SAFE_MATCH": 2158,
+            "CANNOT_VERIFY": 95
+          }
+        },
+        "lookalike_molecule": {
+          "n": 2452,
+          "falseMatches": 0,
+          "selfMatched": 0,
+          "outcomes": {
+            "NOT_IN_CATALOGUE": 1088,
+            "NO_SAFE_MATCH": 1353,
+            "CANNOT_VERIFY": 3,
+            "MATCH": 8
+          }
+        }
+      },
+      "false_match_rate_upper95_rule_of_three": 1.2622703193964665e-05,
+      "method": "every round-trip-valid single-attribute mutation of every component (all vocabulary salt forms, all release classes, all dosage forms, film coat, drop or add a seeded catalogue molecule, swap strengths, basis, unit dimension, total vs per-ml slot, look-alike molecules) through the CLI; a false match is a returned product whose independent canonical composition differs from the mutated query"
+    },
+    "matcher_false_matches_positive": {
+      "ci95": null,
+      "dataset": "catalogue snapshot 20261004T151713Z, structured inputs (not photos)",
+      "measured_at_utc": "2026-10-04T20:35:55Z",
+      "machine": "local development machine (linux x64, Node v22.23.2)",
+      "status": "measured",
+      "value": 0,
+      "n": 6644,
+      "method": "returned products whose independent canonical composition differs from the query (positives)"
+    },
+    "matcher_latency_p50_ms": {
+      "value": 0.271,
+      "status": "measured",
+      "n": 10000,
+      "ci95": null,
+      "method": "round-trip through scripts/matcher-cli.ts (JSONL pipe included), local code only",
+      "dataset": "10000 seeded synthetic queries, catalogue snapshot 20261004T151713Z",
+      "measured_at_utc": "2026-10-04T20:36:05Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "matcher_latency_p95_ms": {
+      "value": 0.42,
+      "status": "measured",
+      "n": 10000,
+      "ci95": null,
+      "method": "round-trip through scripts/matcher-cli.ts (JSONL pipe included), local code only",
+      "dataset": "10000 seeded synthetic queries, catalogue snapshot 20261004T151713Z",
+      "measured_at_utc": "2026-10-04T20:36:05Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "matcher_returned_rows_identical": {
+      "ci95": null,
+      "dataset": "catalogue snapshot 20261004T151713Z, structured inputs (not photos)",
+      "measured_at_utc": "2026-10-04T20:35:55Z",
+      "machine": "local development machine (linux x64, Node v22.23.2)",
+      "status": "structural_invariant",
+      "value": null,
+      "n": null,
+      "method": "matchComposition returns only candidates for which compareComposition is equal; this holds by construction and is not a measurement"
+    },
+    "matcher_strip_self_match_rate": {
+      "ci95": null,
+      "dataset": "catalogue snapshot 20261004T151713Z, structured inputs (not photos)",
+      "measured_at_utc": "2026-10-04T20:35:55Z",
+      "machine": "local development machine (linux x64, Node v22.23.2)",
+      "status": "measured",
+      "value": 1,
+      "n": 6644,
+      "by_kind": {
+        "positive": {
+          "n": 1661,
+          "falseMatches": 0,
+          "selfMatched": 1661,
+          "outcomes": {
+            "MATCH": 1661
+          }
+        },
+        "unit_rescale": {
+          "n": 3322,
+          "falseMatches": 0,
+          "selfMatched": 3322,
+          "outcomes": {
+            "MATCH": 3322
+          }
+        },
+        "volume_rescale": {
+          "n": 1661,
+          "falseMatches": 0,
+          "selfMatched": 1661,
+          "outcomes": {
+            "MATCH": 1661
+          }
+        }
+      },
+      "method": "each expressible parsed product as a strip, plus g/mcg and per-5-ml rewrites, through scripts/matcher-cli.ts; counts cases that return their source product"
+    },
+    "model_comparison": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "field accuracy for Haiku 4.5, Sonnet 5.5 and Opus 5.5 on the same photos (Batch API) (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    },
+    "photo_abstention_rate": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "share of real photos where the system abstains (unreadable, invalid, no safe match) (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    },
+    "real_photo_safe_match_precision": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "share of returned products identical to the labelled composition, with a 95% interval (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    },
+    "scan_latency_p95": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "95th percentile end-to-end /api/scan latency (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    },
+    "synthetic_negative_false_matches": {
+      "value": 0,
+      "status": "measured",
+      "n": 8871,
+      "ci95": [
+        0.0,
+        0.000416
+      ],
+      "method": "returned non-identical products over single-attribute negatives (strength x2, release, dosage form, salt form, drop or add a component); ci95 is the exact Clopper-Pearson interval on the false-match rate",
+      "dataset": "catalogue snapshot 20261004T151713Z, synthetic structured inputs (not photos), seed 42",
+      "measured_at_utc": "2026-10-04T20:36:01Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "synthetic_positive_recall": {
+      "value": 1.0,
+      "status": "measured",
+      "n": 4987,
+      "ci95": [
+        0.99923,
+        1.0
+      ],
+      "method": "positives (reordered, g instead of mg, IP suffixes, reviewed eq.-to) that return their source product; Wilson interval",
+      "dataset": "catalogue snapshot 20261004T151713Z, synthetic structured inputs (not photos), seed 42",
+      "measured_at_utc": "2026-10-04T20:36:01Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "synthetic_safe_match_precision": {
+      "value": 1.0,
+      "status": "measured",
+      "n": 5622,
+      "ci95": [
+        0.999344,
+        1.0
+      ],
+      "method": "share of returned products whose canonical composition equals the query (positives and negatives); exact Clopper-Pearson interval",
+      "dataset": "catalogue snapshot 20261004T151713Z, synthetic structured inputs (not photos), seed 42",
+      "measured_at_utc": "2026-10-04T20:36:01Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "unit_tests_python": {
+      "value": 312,
+      "status": "measured",
+      "n": 312,
+      "ci95": null,
+      "method": "pytest collected tests",
+      "dataset": "data, evals, scripts",
+      "measured_at_utc": "2026-10-06T14:06:22Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "unit_tests_typescript": {
+      "value": 1334,
+      "status": "measured",
+      "n": 1334,
+      "ci95": null,
+      "method": "vitest default suite, 1334 passed",
+      "dataset": "lib, components, mcp",
+      "measured_at_utc": "2026-10-06T14:06:22Z",
+      "machine": "local development machine (linux x86_64, Python 3.12.8)"
+    },
+    "user_correction_rate": {
+      "value": null,
+      "status": "pending",
+      "n": null,
+      "ci95": null,
+      "method": "share of confirmations where the user edited the reading (pending: no ANTHROPIC_API_KEY, no consented real-photo set in evals/real/)",
+      "dataset": "real strip photos (sealed test split)",
+      "measured_at_utc": null,
+      "machine": null
+    }
+  }
+}

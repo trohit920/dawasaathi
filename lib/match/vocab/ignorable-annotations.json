@@ -1,0 +1,15 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Parenthesised annotations that do not change the active composition and are dropped. Any other unknown parenthetical makes a row NotParseable. Flavour and sugar-free entries were added by the builder and need review.",
+  "entries": [
+    "r-dna origin",
+    "rdna origin",
+    "orange flavour",
+    "mix fruit flavour",
+    "vanilla",
+    "chocolate",
+    "sugar free",
+    "suger free"
+  ]
+}

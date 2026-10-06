@@ -1,0 +1,13 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Literal spellings of the S-enantiomer prefix, canonicalised to \"s-\". S-isomers are distinct molecules from the racemate; no stemming of distinct-name molecules.",
+  "entries": [
+    "S(-)",
+    "S (-)",
+    "S(-)-",
+    "S (-)-",
+    "S-",
+    "S- "
+  ]
+}

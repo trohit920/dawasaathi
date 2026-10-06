@@ -1,0 +1,60 @@
+{
+  "program": "clip-mcp",
+  "syllablesPerSecond": 4.95,
+  "language": "en",
+  "fps": 30,
+  "totalFrames": 425,
+  "totalSec": 14.167,
+  "lengthScale": 1.0,
+  "voice": "en_GB-alba-medium",
+  "scenes": [
+    {
+      "id": "C1",
+      "from": 0,
+      "durationInFrames": 144
+    },
+    {
+      "id": "C2",
+      "from": 144,
+      "durationInFrames": 176
+    },
+    {
+      "id": "C3",
+      "from": 320,
+      "durationInFrames": 105
+    }
+  ],
+  "lines": [
+    {
+      "scene": "C1",
+      "language": "en",
+      "text": "The same exact matcher runs as an open MCP server.",
+      "subtitles": {},
+      "from": 15,
+      "to": 126,
+      "startSec": 0.5,
+      "endSec": 4.215
+    },
+    {
+      "scene": "C2",
+      "language": "en",
+      "text": "Any AI agent can look up the Jan Aushadhi generic, never a closest match.",
+      "subtitles": {},
+      "from": 159,
+      "to": 302,
+      "startSec": 5.315,
+      "endSec": 10.075
+    },
+    {
+      "scene": "C3",
+      "language": "en",
+      "text": "Every answer carries the safety line.",
+      "subtitles": {},
+      "from": 335,
+      "to": 402,
+      "startSec": 11.175,
+      "endSec": 13.416
+    }
+  ],
+  "cues": []
+}

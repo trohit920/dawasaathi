@@ -1,0 +1,20 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Metal or cation molecules. A strip 'X salt eq. to X n mg' for these is read as elemental basis (eq. to the metal), never base_eq.",
+  "entries": [
+    "calcium",
+    "zinc",
+    "iron",
+    "ferrous",
+    "ferric",
+    "magnesium",
+    "potassium",
+    "sodium",
+    "lithium",
+    "copper",
+    "selenium",
+    "chromium",
+    "manganese"
+  ]
+}

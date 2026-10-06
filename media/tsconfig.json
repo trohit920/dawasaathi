@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "ES2023"],
+    "types": ["node"],
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "plugins": [],
+    "paths": {},
+    "tsBuildInfoFile": "../node_modules/.cache/tsbuildinfo-media.json"
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.json", "scripts/**/*.ts", "audio/**/*.ts"],
+  "exclude": ["out", "node_modules", "public", "models"]
+}

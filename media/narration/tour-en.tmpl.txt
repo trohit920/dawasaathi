@@ -1,0 +1,9 @@
+# Tour of the new ways to use DawaSaathi, English master (~40 s). Line-parallel with tour-hi.
+# Every capability named here is live in the app; the official stock feed is only "ready if PMBI agrees".
+K1 | No photo? Type the medicine instead. The same confirm step comes first.
+K2 | Add each medicine to My list, and get one slip for the whole prescription.
+K3 | Enter a PIN code. 175037 shows Cholthra, Sarkaghat, Mandi, and each Kendra's straight-line distance.
+K3 | {{fact:pins_located_share}} of India's PIN codes are located precisely. For the rest, the app says so.
+K4 | People can tell others whether a Kendra had the medicine. These are user reports, and they are not verified.
+K4 | An official stock feed is ready, if PMBI agrees to share it.
+K5 | And if a result looks wrong, report it in a few taps. No personal details are asked.

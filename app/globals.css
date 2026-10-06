@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+/*
+ * DawaSaathi tokens (see .dev/design/PLAN.md). Six hues: paper, strip ink, foil, leaf,
+ * red line, turmeric. Colour encodes the matcher's verdict only; actions are ink.
+ * "brand" is the primary-action colour and equals strip ink.
+ */
+@theme {
+  --color-paper: #ffffff;
+  --color-ink: #132a4e;
+  --color-ink-soft: #46566e;
+  --color-foil: #e4e9ee;
+  --color-foil-edge: #7d8a99;
+  --color-leaf: #0a6b3c;
+  --color-leaf-deep: #07502c;
+  --color-leaf-tint: #e2f1e7;
+  --color-redline: #be1e2d;
+  --color-red-tint: #fbe7e8;
+  --color-turmeric: #f2b424;
+  --color-turmeric-tint: #fdf1d2;
+  --color-brand: #132a4e;
+  --color-brand-dark: #0b1c38;
+
+
+  --text-meta: 1rem;
+  --text-meta--line-height: 1.45;
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.5;
+  --text-lead: 1.375rem;
+  --text-lead--line-height: 1.4;
+  --text-h3: 1.75rem;
+  --text-h3--line-height: 1.25;
+  --text-h2: 2.1875rem;
+  --text-h2--line-height: 1.2;
+  --text-h1: 2.75rem;
+  --text-h1--line-height: 1.1;
+  --text-price: 3.5rem;
+  --text-price--line-height: 1;
+
+  --radius-sheet: 20px;
+  --radius-control: 12px;
+  --radius-pocket: 6px;
+}
+
+/* next/font sets the font variables on html (see the root layouts), so :root can resolve them. */
+@theme {
+  --font-sans: var(--font-digits), var(--font-latin), var(--font-deva), var(--font-beng), var(--font-taml), var(--font-telu), var(--font-knda), var(--font-mlym), var(--font-gujr), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Indic scripts need taller lines for matras and conjuncts. */
+  :lang(hi), :lang(mr), :lang(bn), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(gu) {
+    line-height: 1.75;
+  }
+  :is(:lang(hi), :lang(mr), :lang(bn), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(gu)) :is(h1, h2, h3) {
+    line-height: 1.4;
+  }
+  :is(:lang(ta), :lang(ml)) :is(h1, h2) {
+    overflow-wrap: anywhere;
+  }
+  h1, h2 {
+    letter-spacing: -0.01em;
+  }
+  :is(:lang(hi), :lang(mr), :lang(bn), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(gu)) :is(h1, h2) {
+    letter-spacing: 0;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .tap {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  /* A vertical rule before a note: red line (safety) by default, turmeric (caution). */
+  .rule {
+    position: relative;
+    padding-left: 1.25rem;
+  }
+  .rule::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 6px;
+    border-radius: 3px;
+    background: var(--rule-colour, var(--color-redline));
+  }
+  .rule-turmeric {
+    --rule-colour: var(--color-turmeric);
+  }
+  .rule-leaf {
+    --rule-colour: var(--color-leaf);
+  }
+
+  /* Perforation between separable parts (ingredients, slip tear edge). */
+  .perforated,
+  .perforated-list > * + * {
+    background-image: linear-gradient(90deg, var(--color-foil-edge) 50%, transparent 50%);
+    background-size: 12px 2px;
+    background-repeat: repeat-x;
+    background-position: top;
+  }
+
+  /* Blister pocket in drawn strips. */
+  .pocket {
+    flex: 1 1 0;
+    height: 70%;
+    border-radius: var(--radius-pocket);
+  }
+}
+
+/* Long agglutinated Tamil and Malayalam words: one step down on phones. Unlayered on
+   purpose, so it wins over the h1 size utility. */
+@media (max-width: 47.99rem) {
+  :is(:lang(ta), :lang(ml)) h1 {
+    font-size: var(--text-h3);
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    font-size: 14pt;
+    color: #000;
+  }
+  .print-plain {
+    border-color: #000 !important;
+    background: #fff !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

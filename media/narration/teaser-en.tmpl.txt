@@ -1,0 +1,5 @@
+# English subtitles for the Hindi teaser (line-parallel with teaser-hi).
+T1 | Photograph your medicine, and find the cheaper Jan Aushadhi option.
+T2 | The app asks you to confirm first, then shows the exact same generic.
+T3 | If the match is not certain, it says so plainly: ask your pharmacist.
+T4 | An independent, open-source project.

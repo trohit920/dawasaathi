@@ -1,0 +1,9 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Brand words that may precede a wrapper composition (F8); the wrapper text is ignored and the parenthesised components are parsed.",
+  "entries": [
+    "janaushadhi",
+    "janushadhi"
+  ]
+}

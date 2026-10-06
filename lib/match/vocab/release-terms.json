@@ -1,0 +1,115 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Lexical release-type terms (lower case). Classes are distinct: SR, ER, PR, CR, MR and DR_GR are never treated as equal without a reviewed equivalence entry (none shipped).",
+  "entries": [
+    {
+      "phrase": "sustained release",
+      "release": "SR"
+    },
+    {
+      "phrase": "sustained-release",
+      "release": "SR"
+    },
+    {
+      "phrase": "sr",
+      "release": "SR"
+    },
+    {
+      "phrase": "extended release",
+      "release": "ER"
+    },
+    {
+      "phrase": "extended-release",
+      "release": "ER"
+    },
+    {
+      "phrase": "er",
+      "release": "ER"
+    },
+    {
+      "phrase": "xr",
+      "release": "ER"
+    },
+    {
+      "phrase": "prolonged release",
+      "release": "PR"
+    },
+    {
+      "phrase": "prolonged-release",
+      "release": "PR"
+    },
+    {
+      "phrase": "pr",
+      "release": "PR"
+    },
+    {
+      "phrase": "controlled release",
+      "release": "CR"
+    },
+    {
+      "phrase": "controlled-release",
+      "release": "CR"
+    },
+    {
+      "phrase": "cr",
+      "release": "CR"
+    },
+    {
+      "phrase": "modified release",
+      "release": "MR"
+    },
+    {
+      "phrase": "modified-release",
+      "release": "MR"
+    },
+    {
+      "phrase": "mr",
+      "release": "MR"
+    },
+    {
+      "phrase": "gastro-resistant",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "gastro resistant",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "delayed release",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "delayed-release",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "enteric coated",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "enteric-coated",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "dr",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "ec",
+      "release": "DR_GR"
+    },
+    {
+      "phrase": "ir",
+      "release": "IR"
+    },
+    {
+      "phrase": "immediate release",
+      "release": "IR"
+    },
+    {
+      "phrase": "immediate-release",
+      "release": "IR"
+    }
+  ]
+}

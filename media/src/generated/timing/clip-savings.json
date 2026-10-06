@@ -1,0 +1,73 @@
+{
+  "program": "clip-savings",
+  "syllablesPerSecond": 4.56,
+  "language": "en",
+  "fps": 30,
+  "totalFrames": 428,
+  "totalSec": 14.267,
+  "lengthScale": 1.0,
+  "voice": "en_GB-alba-medium",
+  "scenes": [
+    {
+      "id": "C1",
+      "from": 0,
+      "durationInFrames": 121
+    },
+    {
+      "id": "C2",
+      "from": 121,
+      "durationInFrames": 179
+    },
+    {
+      "id": "C3",
+      "from": 300,
+      "durationInFrames": 128
+    }
+  ],
+  "lines": [
+    {
+      "scene": "C1",
+      "language": "en",
+      "text": "Photograph the strip, and confirm what was read.",
+      "subtitles": {},
+      "from": 15,
+      "to": 103,
+      "startSec": 0.5,
+      "endSec": 3.449
+    },
+    {
+      "scene": "C2",
+      "language": "en",
+      "text": "DawaSaathi helps you find the exact Jan Aushadhi generic, and the saving per unit.",
+      "subtitles": {},
+      "from": 136,
+      "to": 282,
+      "startSec": 4.549,
+      "endSec": 9.414
+    },
+    {
+      "scene": "C3",
+      "language": "en",
+      "text": "Confirm with your doctor or pharmacist before switching.",
+      "subtitles": {},
+      "from": 315,
+      "to": 410,
+      "startSec": 10.514,
+      "endSec": 13.66
+    }
+  ],
+  "cues": [
+    {
+      "sound": "shutter",
+      "frame": 24
+    },
+    {
+      "sound": "ticks",
+      "frame": 136
+    },
+    {
+      "sound": "chime",
+      "frame": 181
+    }
+  ]
+}

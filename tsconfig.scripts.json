@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "dom"],
+    "types": ["node"],
+    "tsBuildInfoFile": "node_modules/.cache/tsbuildinfo-scripts.json"
+  },
+  "include": ["scripts/**/*.ts", "lib/**/*.ts"],
+  "exclude": ["node_modules", "lib/**/*.test.ts", "lib/**/__tests__/**", "lib/client/**", "lib/flow/session-store.ts", "lib/fonts.ts", "lib/server/page-context.ts"]
+}

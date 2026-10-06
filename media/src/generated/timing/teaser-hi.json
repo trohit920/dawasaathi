@@ -1,0 +1,92 @@
+{
+  "program": "teaser-hi",
+  "syllablesPerSecond": 4.69,
+  "language": "hi",
+  "fps": 30,
+  "totalFrames": 614,
+  "totalSec": 20.467,
+  "lengthScale": 1.0,
+  "voice": "hi_IN-pratham-medium",
+  "scenes": [
+    {
+      "id": "T1",
+      "from": 0,
+      "durationInFrames": 162
+    },
+    {
+      "id": "T2",
+      "from": 162,
+      "durationInFrames": 169
+    },
+    {
+      "id": "T3",
+      "from": 331,
+      "durationInFrames": 178
+    },
+    {
+      "id": "T4",
+      "from": 509,
+      "durationInFrames": 105
+    }
+  ],
+  "lines": [
+    {
+      "scene": "T1",
+      "language": "hi",
+      "text": "दवा की फ़ोटो खींचिए, जन औषधि का सस्ता विकल्प जानिए।",
+      "subtitles": {
+        "en": "Photograph your medicine, and find the cheaper Jan Aushadhi option."
+      },
+      "from": 15,
+      "to": 144,
+      "startSec": 0.5,
+      "endSec": 4.784
+    },
+    {
+      "scene": "T2",
+      "language": "hi",
+      "text": "ऐप पहले आपसे पुष्टि करवाता है, फिर ठीक वही जेनेरिक दिखाता है।",
+      "subtitles": {
+        "en": "The app asks you to confirm first, then shows the exact same generic."
+      },
+      "from": 177,
+      "to": 313,
+      "startSec": 5.884,
+      "endSec": 10.447
+    },
+    {
+      "scene": "T3",
+      "language": "hi",
+      "text": "मिलान पक्का न हो, तो साफ़ कहता है: अपने फ़ार्मासिस्ट से पूछें।",
+      "subtitles": {
+        "en": "If the match is not certain, it says so plainly: ask your pharmacist."
+      },
+      "from": 346,
+      "to": 491,
+      "startSec": 11.547,
+      "endSec": 16.353
+    },
+    {
+      "scene": "T4",
+      "language": "hi",
+      "text": "स्वतंत्र, ओपन-सोर्स प्रोजेक्ट।",
+      "subtitles": {
+        "en": "An independent, open-source project."
+      },
+      "from": 524,
+      "to": 588,
+      "startSec": 17.453,
+      "endSec": 19.59
+    }
+  ],
+  "cues": [
+    {
+      "sound": "shutter",
+      "frame": 21
+    },
+    {
+      "sound": "chime",
+      "frame": 237
+    }
+  ]
+}

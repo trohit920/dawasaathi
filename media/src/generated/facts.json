@@ -1,0 +1,346 @@
+{
+  "unit_tests_typescript": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "1,334"
+  },
+  "unit_tests_python": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "312"
+  },
+  "unit_tests_total": {
+    "status": "derived",
+    "source": "evals/results.json (TypeScript + Python test counts)",
+    "display": "1,646"
+  },
+  "mutation_checks": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "237,667"
+  },
+  "mutation_false_matches": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "0"
+  },
+  "synthetic_precision": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "100.00%"
+  },
+  "synthetic_precision_ci_low": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "99.93%"
+  },
+  "synthetic_cases": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "5,622"
+  },
+  "synthetic_negative_false_matches": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "0"
+  },
+  "matcher_latency_p95_ms": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "0.42 ms"
+  },
+  "catalogue_parse_coverage": {
+    "status": "measured",
+    "source": "evals/results.json",
+    "display": "78.45%"
+  },
+  "real_photo_safe_match_precision": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "photo_abstention_rate": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "cost_per_scan_usd": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "extraction_field_accuracy": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "model_comparison": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "user_correction_rate": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "scan_latency_p95": {
+    "status": "pending",
+    "source": "evals/results.json",
+    "display": "pending"
+  },
+  "catalogue_rows": {
+    "status": "measured",
+    "source": "catalogue build report (public/data/build-report.json)",
+    "display": "2,439"
+  },
+  "catalogue_medicines": {
+    "status": "measured",
+    "source": "catalogue build report (public/data/build-report.json)",
+    "display": "2,125"
+  },
+  "catalogue_parsed": {
+    "status": "measured",
+    "source": "catalogue build report (public/data/build-report.json)",
+    "display": "1,667"
+  },
+  "catalogue_fetched": {
+    "status": "measured",
+    "source": "catalogue build report (public/data/build-report.json)",
+    "display": "4 Oct 2026"
+  },
+  "catalogue_fetched_hi": {
+    "status": "measured",
+    "source": "catalogue build report (public/data/build-report.json)",
+    "display": "4 अक्टूबर 2026"
+  },
+  "kendra_verified": {
+    "status": "measured",
+    "source": "Kendra index header (public/data/kendras/index.json)",
+    "display": "20,788"
+  },
+  "kendra_unverified": {
+    "status": "measured",
+    "source": "Kendra index header (public/data/kendras/index.json)",
+    "display": "335"
+  },
+  "kendra_fetched": {
+    "status": "measured",
+    "source": "Kendra index header (public/data/kendras/index.json)",
+    "display": "4 Oct 2026"
+  },
+  "kendra_fetched_hi": {
+    "status": "measured",
+    "source": "Kendra index header (public/data/kendras/index.json)",
+    "display": "4 अक्टूबर 2026"
+  },
+  "pins_total": {
+    "status": "measured",
+    "source": "PIN directory build (public/data/pins/meta.json), India Post directory (GODL-India)",
+    "display": "19,586"
+  },
+  "pins_located": {
+    "status": "measured",
+    "source": "PIN directory build (public/data/pins/meta.json), India Post directory (GODL-India)",
+    "display": "15,962"
+  },
+  "pins_located_share": {
+    "status": "derived",
+    "source": "PIN directory build (public/data/pins/meta.json), India Post directory (GODL-India) (located / pins, rounded down)",
+    "display": "81%"
+  },
+  "build_api_cost_usd": {
+    "status": "measured",
+    "source": "build log (.dev/STATE.md), API cost of the build itself",
+    "display": "US$0.00"
+  },
+  "cited_oop_2022_23": {
+    "status": "cited",
+    "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+    "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+    "asOf": "2022-23",
+    "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से",
+    "asOfHi": "2022-23",
+    "display": "43.4%"
+  },
+  "cited_oop_2022_23_asof": {
+    "status": "cited",
+    "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+    "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+    "asOf": "2022-23",
+    "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से",
+    "asOfHi": "2022-23",
+    "display": "2022-23"
+  },
+  "cited_oop_2022_23_asof_hi": {
+    "status": "cited",
+    "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+    "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+    "asOf": "2022-23",
+    "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से",
+    "asOfHi": "2022-23",
+    "display": "2022-23"
+  },
+  "cited_oop_2013_14": {
+    "status": "cited",
+    "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+    "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+    "asOf": "2013-14",
+    "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से",
+    "asOfHi": "2013-14",
+    "display": "64.2%"
+  },
+  "cited_oop_2013_14_asof": {
+    "status": "cited",
+    "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+    "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+    "asOf": "2013-14",
+    "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से",
+    "asOfHi": "2013-14",
+    "display": "2013-14"
+  },
+  "cited_oop_2013_14_asof_hi": {
+    "status": "cited",
+    "source": "National Health Accounts 2022-23 (NHSRC), via Dataful",
+    "url": "https://insights.dataful.in/articles/how-indias-healthcare-financing-shifted-in-a-decade",
+    "asOf": "2013-14",
+    "sourceHi": "राष्ट्रीय स्वास्थ्य लेखा 2022-23 (NHSRC), Dataful के माध्यम से",
+    "asOfHi": "2013-14",
+    "display": "2013-14"
+  },
+  "cited_kendras_2026_06_30": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "30 June 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "30 जून 2026",
+    "display": "20,149"
+  },
+  "cited_kendras_2026_06_30_asof": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "30 June 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "30 जून 2026",
+    "display": "30 June 2026"
+  },
+  "cited_kendras_2026_06_30_asof_hi": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "30 June 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "30 जून 2026",
+    "display": "30 जून 2026"
+  },
+  "cited_price_gap": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "50% to 80%"
+  },
+  "cited_price_gap_asof": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "24 July 2026"
+  },
+  "cited_price_gap_asof_hi": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "24 जुलाई 2026"
+  },
+  "cited_medicines_oop": {
+    "status": "cited",
+    "source": "Prinja et al. 2022, Health Policy and Planning 37(9)",
+    "url": "https://pure.jgu.edu.in/id/eprint/4726/",
+    "asOf": "2022",
+    "sourceHi": "प्रिंजा व अन्य 2022, Health Policy and Planning 37(9)",
+    "asOfHi": "2022",
+    "display": "a large part"
+  },
+  "cited_medicines_oop_asof": {
+    "status": "cited",
+    "source": "Prinja et al. 2022, Health Policy and Planning 37(9)",
+    "url": "https://pure.jgu.edu.in/id/eprint/4726/",
+    "asOf": "2022",
+    "sourceHi": "प्रिंजा व अन्य 2022, Health Policy and Planning 37(9)",
+    "asOfHi": "2022",
+    "display": "2022"
+  },
+  "cited_medicines_oop_asof_hi": {
+    "status": "cited",
+    "source": "Prinja et al. 2022, Health Policy and Planning 37(9)",
+    "url": "https://pure.jgu.edu.in/id/eprint/4726/",
+    "asOf": "2022",
+    "sourceHi": "प्रिंजा व अन्य 2022, Health Policy and Planning 37(9)",
+    "asOfHi": "2022",
+    "display": "2022"
+  },
+  "cited_price_gap_low": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "50%"
+  },
+  "cited_price_gap_low_asof": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "24 July 2026"
+  },
+  "cited_price_gap_low_asof_hi": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "24 जुलाई 2026"
+  },
+  "cited_price_gap_high": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "80%"
+  },
+  "cited_price_gap_high_asof": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "24 July 2026"
+  },
+  "cited_price_gap_high_asof_hi": {
+    "status": "cited",
+    "source": "Indian Pharma Post, 24 July 2026",
+    "url": "https://www.indianpharmapost.com/policy/lite/govt-targets-25000-jan-aushadhi-kendras-by-march-2027-21058",
+    "asOf": "24 July 2026",
+    "sourceHi": "इंडियन फ़ार्मा पोस्ट, 24 जुलाई 2026",
+    "asOfHi": "24 जुलाई 2026",
+    "display": "24 जुलाई 2026"
+  }
+}

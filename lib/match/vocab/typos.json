@@ -1,0 +1,63 @@
+{
+  "reviewStatus": "PENDING PHARMACIST REVIEW",
+  "reviewedBy": null,
+  "note": "Exact token replacements for misspellings observed in the source catalogue. Case-insensitive whole-token match; never fuzzy.",
+  "entries": [
+    {
+      "from": "Dithylamine",
+      "to": "Diethylamine"
+    },
+    {
+      "from": "Linceed",
+      "to": "Linseed"
+    },
+    {
+      "from": "Chlorthalidon",
+      "to": "Chlorthalidone"
+    },
+    {
+      "from": "Extended-relase",
+      "to": "Extended-release"
+    },
+    {
+      "from": "Thiocholchicoside",
+      "to": "Thiocolchicoside"
+    },
+    {
+      "from": "Pthalate",
+      "to": "Phthalate"
+    },
+    {
+      "from": "Oxelate",
+      "to": "Oxalate"
+    },
+    {
+      "from": "Magnessium",
+      "to": "Magnesium"
+    },
+    {
+      "from": "Gastro-Resistance",
+      "to": "Gastro-resistant"
+    },
+    {
+      "from": "Hydrchloride",
+      "to": "Hydrochloride"
+    },
+    {
+      "from": "Glimipride",
+      "to": "Glimepiride"
+    },
+    {
+      "from": "Sulfates",
+      "to": "Sulfate"
+    },
+    {
+      "from": "Sulphates",
+      "to": "Sulphate"
+    },
+    {
+      "from": "Ornithin",
+      "to": "Ornithine"
+    }
+  ]
+}

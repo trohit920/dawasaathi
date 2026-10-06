@@ -1,0 +1,126 @@
+# Production deploy with gates and a manual approval. Dispatch-only.
+# 1. build: permission guard (vars.DATA_PERMISSION_GRANTED), fetch + validate the official
+#    lists and the PIN directory, price-drift gate (a5: every flagged row needs a committed
+#    ack in data/acks/<snapshot>.json), data build, all checks, `vercel pull` + `vercel build`,
+#    deploy-readiness check against the pulled production env. The prebuilt output is uploaded.
+# 2. deploy: runs in the "production" environment, which must be configured with required
+#    reviewers (Settings > Environments), so a person approves before `vercel deploy --prebuilt`.
+# Snapshots are kept between runs in the Actions cache (they are gitignored, never committed).
+name: deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Permission guard
+        env:
+          DATA_PERMISSION_GRANTED: ${{ vars.DATA_PERMISSION_GRANTED }}
+        run: |
+          if [ "$DATA_PERMISSION_GRANTED" != "true" ]; then
+            echo "PMBI permission not recorded (vars.DATA_PERMISSION_GRANTED != true). Not deploying."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore previous snapshots (for the diff and drift gates)
+        uses: actions/cache/restore@v4
+        with:
+          path: data/snapshots
+          key: data-snapshots-${{ github.run_id }}
+          restore-keys: data-snapshots-
+      - name: Install
+        run: |
+          npm ci
+          python -m venv .venv
+          .venv/bin/pip install -r requirements.lock
+          .venv/bin/pip install -e .
+      - name: Fetch and validate the official lists and the PIN directory
+        run: |
+          npm run data:fetch
+          npm run data:validate
+          npm run data:fetch-pins
+      - name: Price-drift and vanished-Kendra gate (needs acks for flagged rows)
+        run: |
+          if [ "$(ls data/snapshots | grep -cE '^[0-9]{8}T[0-9]{6}Z$')" -ge 2 ]; then
+            npm run data:drift-gate
+          else
+            echo "First snapshot: no previous one to gate against." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Save snapshots for the next run
+        uses: actions/cache/save@v4
+        with:
+          path: data/snapshots
+          key: data-snapshots-${{ github.run_id }}
+      - name: Build data, then all checks
+        run: |
+          npm run data:build
+          npm run check
+          npm run check:readme
+      - name: Vercel pull and build (production)
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          npx --yes vercel@62.2.0 pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx --yes vercel@62.2.0 build --prod --token="$VERCEL_TOKEN"
+          npm run check:trace
+      - name: Deploy readiness (grievance contact, Upstash, salt, permission, data age)
+        run: npm run check:deploy -- --env-file .vercel/.env.production.local
+      - name: Upload prebuilt output
+        uses: actions/upload-artifact@v4
+        with:
+          name: vercel-output
+          path: .vercel/output
+          include-hidden-files: true
+          retention-days: 3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Download prebuilt output
+        uses: actions/download-artifact@v4
+        with:
+          name: vercel-output
+          path: .vercel/output
+      - name: Deploy the prebuilt output (after manual approval)
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          npx --yes vercel@62.2.0 pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx --yes vercel@62.2.0 deploy --prebuilt --prod --token="$VERCEL_TOKEN" > deployment-url.txt
+          echo "Deployed: $(cat deployment-url.txt)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Smoke check the deployment
+        run: |
+          url="$(cat deployment-url.txt)"
+          curl -fsS "$url/api/health" | tee health.json
+          grep -q '"status":"\(ok\|degraded\)"' health.json

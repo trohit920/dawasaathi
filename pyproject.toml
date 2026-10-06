@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dawasaathi"
+version = "0.1.0"
+description = "DawaSaathi data pipeline and evals harness (Python side)."
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+dependencies = [
+    "httpx>=0.28,<0.29",
+    "pandas>=2.2,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff==0.16.10",
+    "mypy==2.4.0",
+    "pytest==9.1.1",
+    "hypothesis==6.168.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["data", "evals", "media"]
+include = ["dawasaathi_data*", "dawasaathi_evals*", "pymedia*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["node_modules", ".next", "media/out", "media/models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "D", "T20", "BLE", "S", "PLR2004", "PLR0915", "ERA", "SIM", "RET", "PTH", "DTZ"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.pylint]
+max-statements = 50
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S101", "PLR2004", "D103"]
+"data/dawasaathi_data/models.py" = ["N815"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+exclude = ["(^|/)node_modules/", "(^|/)build/"]
+mypy_path = ["data", "evals", "media"]
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+module = ["faster_whisper", "faster_whisper.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib"
+testpaths = ["data/tests", "evals/tests", "scripts/tests", "media/tests"]

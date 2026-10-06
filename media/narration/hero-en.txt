@@ -1,0 +1,15 @@
+# Hero film, English master. One sentence per line: SCENE | text. "@hi" = Hindi voice.
+# Line-parallel with hero-hi.tmpl.txt. Numbers only through fact placeholders.
+S1 | Every month, the same strips. The same bill.
+S2 | Families in India pay much of their healthcare from their own pockets, and medicines are a big part of it.
+S3 | There are 20,149 Jan Aushadhi Kendras. The government says their medicines cost 50% to 80% less.
+S3 | PMBI's Jan Aushadhi Sugam app already lets you search generics and compare prices.
+S4 | DawaSaathi is a prototype for one step next to it. Photograph the strip, or type the name, and confirm what it read.
+S4 | Then it shows the exact Jan Aushadhi generic, when one exists, and the saving per unit.
+S5 | If anything differs, even the strength, it says: no safe match, ask your pharmacist.
+S5 | It never guesses.
+S6 | 1,646 automated tests. 0 wrong matches on 237,667 synthetic checks.
+S6 | Accuracy on real photos is still pending, and the app says so.
+S7 | Make a slip for the pharmacist, or hear it read aloud.
+S7@hi | मुझे यह जन औषधि जेनेरिक दवा चाहिए।
+S7 | Open source and free. It goes live once the data permission is granted.
